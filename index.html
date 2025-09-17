@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>AgentFrog</title>
+
+<link href="./assets/css/style.css" rel="stylesheet"/></head>
+<body>
+<div class="hero"></div>
+<main class="panel">
+<a class="btn btn--primary" href="#" id="btnBuy">Buy on Raydium</a>
+<a class="btn" href="#" id="btnChart">View Chart</a>
+<a class="btn" href="https://x.com/AgentFrogAI" id="btnTwitter">Twitter</a>
+<a class="btn" href="https://t.me/AgentFrogAi" id="btnTelegram">Telegram</a>
+<div class="contract"><strong>CONTRACT:</strong> <span id="ca">COMING_SOON</span><button class="copy" id="copyBtn">Copy</button></div>
+</main>
+<script>
+const LINKS = {RAYDIUM:'',CHART:'',CONTRACT:'COMING_SOON'};
+if(LINKS.RAYDIUM)document.getElementById('btnBuy').href=LINKS.RAYDIUM;
+if(LINKS.CHART)document.getElementById('btnChart').href=LINKS.CHART;
+document.getElementById('ca').textContent=LINKS.CONTRACT;
+document.getElementById('copyBtn').addEventListener('click',()=>{
+  navigator.clipboard.writeText(document.getElementById('ca').textContent);
+});
+</script>
+</body>
+</html>
